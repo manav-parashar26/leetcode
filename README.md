@@ -6,6 +6,7 @@ DSA - question solving
 ## Array
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/manav-parashar26/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0055-jump-game](https://github.com/manav-parashar26/leetcode/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/manav-parashar26/leetcode/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/manav-parashar26/leetcode/tree/master/0057-insert-interval) |
@@ -673,6 +674,7 @@ DSA - question solving
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/manav-parashar26/leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/manav-parashar26/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0142-linked-list-cycle-ii](https://github.com/manav-parashar26/leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/manav-parashar26/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0287-find-the-duplicate-number](https://github.com/manav-parashar26/leetcode/tree/master/0287-find-the-duplicate-number) |
